@@ -377,6 +377,11 @@
       "book_id": "6929beac-2028-4761-9c97-c2445107ac74",
       "member_id": "f64765b5-3edc-4918-bb98-f82c37f2a759",
       "stars": 4.5
+    },
+    {
+      "book_id": "6929beac-2028-4761-9c97-c2445107ac74",
+      "member_id": "fa9df29e-f702-4546-901a-70fe54284c73",
+      "stars": 3
     }
   ]
 }
