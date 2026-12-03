@@ -173,6 +173,14 @@
       "month_read": "2026-12-01",
       "goodreads_url": "https://www.goodreads.com/book/show/244714079-public-access-afterworld",
       "cover_url": "https://covers.openlibrary.org/b/id/15250310-L.jpg"
+    },
+    {
+      "id": "5da4f059-a704-4cbd-836c-467e101c5962",
+      "title": "Autobiography of Red",
+      "author": "Anne Carson",
+      "month_read": "2026-12-01",
+      "goodreads_url": "https://www.goodreads.com/book/show/61049.Autobiography_of_Red",
+      "cover_url": "https://covers.openlibrary.org/b/id/10069029-L.jpg"
     }
   ],
   "ratings": [
